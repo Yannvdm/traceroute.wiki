@@ -2,7 +2,7 @@
 https://github.com/Yannvdm/traceroute/blob/main/main.py
 
 ## Video :
-https://youtu.be/36ubxwujMpw
+https://youtu.be/NR5k7dmy6wU
 
 ## IA générative 
 
